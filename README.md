@@ -1,5 +1,7 @@
 # Toy Simulation of Symbolic Prediction and Wall-Constraint Learning
 
+Motivated by Crespo-Fernandez, Ray, Silva Filho and Flach (2026), *Continual learning and refinement of causal models through dynamic predicate invention* (arXiv:2602.17217). This is not a reproduction of their method.
+
 This repository contains a grid-world simulation to demonstrate symbolic state prediction and wall-constraint learning for robotic agents. The goal is to test whether an agent can learn the wall constraint rule and improve its state prediction.
 
 ## Experiment setup
@@ -47,8 +49,12 @@ This is only a simplified demonstration, not a full MIL implementation:
 ## How to run
 
 - Python version: 3.10 or later
-- Install dependencies:
+- Install dependencies and run the experiments:
 
 ```bash
 pip install matplotlib
 
+python3 "learn.py"
+python3 "robot wall.py"
+python3 "bug predictor.py"
+```
